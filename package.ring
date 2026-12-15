@@ -61,7 +61,6 @@ aPackageInfo = [
 		"libraries/Ring_MCP_SDK/tests/test_api.ring",
 		"libraries/Ring_MCP_SDK/tests/test_protocol.ring",
 		"libraries/Ring_MCP_SDK/tests/test_schema.ring",
-		"libraries/Ring_MCP_SDK/tests/transport1.ring",
 		"samples/UsingMcpSdk/examples/advanced_server.ring",
 		"samples/UsingMcpSdk/examples/hello_server.ring",
 		"samples/UsingMcpSdk/examples/http_server.ring",
